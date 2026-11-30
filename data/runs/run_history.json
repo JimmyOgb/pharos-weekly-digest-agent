@@ -1,5 +1,17 @@
 [
   {
+    "runId": "run_1796019463557_32d8m",
+    "timestamp": "2026-11-30T06:17:46.194Z",
+    "trigger": "SCHEDULED",
+    "status": "SUCCESS",
+    "walletAddress": "0x299ce4113abf88f4997737184aa8a7a3d58ac15c",
+    "periodStart": "2026-11-23T06:00:00.000Z",
+    "periodEnd": "2026-11-30T06:00:00.000Z",
+    "digestId": "digest_1796019463557_299ce4",
+    "durationMs": 2637,
+    "message": "Weekly digest successfully generated for 0x299ce4113abf88f4997737184aa8a7a3d58ac15c. Current period txs: 0, previous: 0."
+  },
+  {
     "runId": "run_1795413086791_nj7yd",
     "timestamp": "2026-11-23T05:51:29.609Z",
     "trigger": "SCHEDULED",

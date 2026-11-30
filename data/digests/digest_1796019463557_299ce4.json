@@ -1,0 +1,168 @@
+{
+  "id": "digest_1796019463557_299ce4",
+  "walletAddress": "0x299ce4113abf88f4997737184aa8a7a3d58ac15c",
+  "network": "Pharos Atlantic Testnet",
+  "chainId": 688689,
+  "generatedAt": "2026-11-30T06:17:46.193Z",
+  "status": "EMPTY",
+  "reportingPeriod": {
+    "start": "2026-11-23T06:00:00.000Z",
+    "end": "2026-11-30T06:00:00.000Z",
+    "durationDays": 7
+  },
+  "previousPeriod": {
+    "start": "2026-11-16T06:00:00.000Z",
+    "end": "2026-11-23T06:00:00.000Z",
+    "durationDays": 7
+  },
+  "currentMetrics": {
+    "periodStart": "2026-11-23T06:00:00.000Z",
+    "periodEnd": "2026-11-30T06:00:00.000Z",
+    "durationDays": 7,
+    "txCount": 0,
+    "successCount": 0,
+    "failedCount": 0,
+    "nativeInflowPros": 0,
+    "nativeOutflowPros": 0,
+    "netNativeChangePros": 0,
+    "totalGasUsed": "0",
+    "gasCostPros": 0,
+    "contractInteractions": 0,
+    "contractCreations": 0,
+    "uniqueContractsInteracted": [],
+    "dataCoverage": "COMPLETE",
+    "coverageDisclosures": [
+      "Strict 7-day period [2026-11-23T06:00:00.000Z to 2026-11-30T06:00:00.000Z)",
+      "Verified against Pharos Atlantic Testnet (Chain ID 688689)",
+      "Retrieved 0 verified transaction receipts"
+    ]
+  },
+  "previousMetrics": {
+    "periodStart": "2026-11-16T06:00:00.000Z",
+    "periodEnd": "2026-11-23T06:00:00.000Z",
+    "durationDays": 7,
+    "txCount": 0,
+    "successCount": 0,
+    "failedCount": 0,
+    "nativeInflowPros": 0,
+    "nativeOutflowPros": 0,
+    "netNativeChangePros": 0,
+    "totalGasUsed": "0",
+    "gasCostPros": 0,
+    "contractInteractions": 0,
+    "contractCreations": 0,
+    "uniqueContractsInteracted": [],
+    "dataCoverage": "COMPLETE",
+    "coverageDisclosures": [
+      "Preceding 7-day period [2026-11-16T06:00:00.000Z to 2026-11-23T06:00:00.000Z)",
+      "Verified against Pharos Atlantic Testnet (Chain ID 688689)",
+      "Retrieved 0 verified transaction receipts"
+    ]
+  },
+  "comparisons": [
+    {
+      "key": "txCount",
+      "label": "Total Transactions",
+      "currentValue": 0,
+      "previousValue": 0,
+      "absoluteChange": "+0",
+      "percentChange": 0,
+      "unit": "txs",
+      "trend": "NEUTRAL",
+      "interpretation": "No activity in either period"
+    },
+    {
+      "key": "successCount",
+      "label": "Successful Transactions",
+      "currentValue": 0,
+      "previousValue": 0,
+      "absoluteChange": "+0",
+      "percentChange": 0,
+      "unit": "txs",
+      "trend": "NEUTRAL",
+      "interpretation": "No activity in either period"
+    },
+    {
+      "key": "failedCount",
+      "label": "Failed Transactions",
+      "currentValue": 0,
+      "previousValue": 0,
+      "absoluteChange": "+0",
+      "percentChange": 0,
+      "unit": "txs",
+      "trend": "NEUTRAL",
+      "interpretation": "No activity in either period"
+    },
+    {
+      "key": "nativeInflow",
+      "label": "Native PROS Inflow",
+      "currentValue": 0,
+      "previousValue": 0,
+      "absoluteChange": "+0.0000",
+      "percentChange": 0,
+      "unit": "PROS",
+      "trend": "NEUTRAL",
+      "interpretation": "No activity in either period"
+    },
+    {
+      "key": "nativeOutflow",
+      "label": "Native PROS Outflow",
+      "currentValue": 0,
+      "previousValue": 0,
+      "absoluteChange": "+0.0000",
+      "percentChange": 0,
+      "unit": "PROS",
+      "trend": "NEUTRAL",
+      "interpretation": "No activity in either period"
+    },
+    {
+      "key": "netNativeChange",
+      "label": "Net Native Balance Shift",
+      "currentValue": 0,
+      "previousValue": 0,
+      "absoluteChange": "+0.0000",
+      "percentChange": 0,
+      "unit": "PROS",
+      "trend": "NEUTRAL",
+      "interpretation": "No activity in either period"
+    },
+    {
+      "key": "gasCost",
+      "label": "Gas Expenditure",
+      "currentValue": 0,
+      "previousValue": 0,
+      "absoluteChange": "+0.0000",
+      "percentChange": 0,
+      "unit": "PROS",
+      "trend": "NEUTRAL",
+      "interpretation": "No activity in either period"
+    },
+    {
+      "key": "contractInteractions",
+      "label": "Contract Interactions",
+      "currentValue": 0,
+      "previousValue": 0,
+      "absoluteChange": "+0",
+      "percentChange": 0,
+      "unit": "calls",
+      "trend": "NEUTRAL",
+      "interpretation": "No activity in either period"
+    }
+  ],
+  "notableEvents": [],
+  "notableEventsExplanation": "No notable transactions or contract events occurred during this reporting period.",
+  "sourceDisclosures": {
+    "rpcUrl": "https://atlantic.dplabs-internal.com",
+    "mcpEndpoint": "https://mcp.pharos.xyz/mcp",
+    "explorerUrl": "https://atlantic.pharosscan.xyz/address/0x299ce4113abf88f4997737184aa8a7a3d58ac15c",
+    "historicalIndexingNote": "Data indexed via official Pharos Atlantic Testnet RPC and SocialScan verified receipts with nonce confirmation.",
+    "verificationMethod": "Dual verification via Pharos JSON-RPC (eth_getTransactionReceipt) and Pharos MCP (tools/call)."
+  },
+  "provenance": {
+    "rawTxCountCurrent": 0,
+    "rawTxCountPrevious": 0,
+    "mcpVerified": true,
+    "rpcVerified": true,
+    "latestBlockAtRun": 33666713
+  }
+}
